@@ -1,5 +1,7 @@
 # 交易所集成XAG指南
 
+English version: https://dev.xagfans.com/list-xag-as-an-exchange.html
+
 XAG在技术上源自于瑞波，因此可以复用瑞波应用代码或使用RippleAPI进行签名操作。假设交易所名字叫Alpha。那么集成XAG后，它将可以上线XAG/BTC，XAG/USD等交易对。为了集成，Alpha交易所必须：
 
 * 在瑞波基因网络上创建XAG钱包。
